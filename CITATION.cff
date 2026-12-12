@@ -13,7 +13,20 @@ preferred-citation:
   authors:
     - family-names: Christodoulou
       given-names: Rafail C.
-    - name: "and co-authors"
+    - family-names: Vamvouras
+      given-names: Georgios
+    - family-names: Esmeraldo
+      given-names: Mateus A.
+    - family-names: Papageorgiou
+      given-names: Platon S.
+    - family-names: Vassiliou
+      given-names: Evros
+    - family-names: Solomou
+      given-names: Elena E.
+    - family-names: Papageorgiou
+      given-names: Sokratis G.
+    - family-names: Georgiou
+      given-names: Michalis F.
   journal: Biomedicines
   year: 2026
   status: submitted

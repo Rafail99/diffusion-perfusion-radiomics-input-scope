@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radiomics-input-scope"
+version = "1.0.0"
+description = "Diffusion-perfusion versus all-sequence radiomic input for tumor-positive disease versus treatment-related change"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

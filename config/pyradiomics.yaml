@@ -1,0 +1,23 @@
+imageType:
+  Original: {}
+  LoG:
+    sigma: [0.5, 1.0, 2.0, 3.0]
+  Wavelet: {}
+
+featureClass:
+  shape: []
+  firstorder: []
+  glcm: []
+  glrlm: []
+  glszm: []
+  gldm: []
+  ngtdm: []
+
+setting:
+  resampledPixelSpacing: [1, 1, 1]
+  interpolator: sitkBSpline
+  normalize: true
+  normalizeScale: 100
+  binWidth: 25
+  correctMask: true
+  label: 1

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Diffusion–perfusion versus all-sequence radiomic input: analysis code"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Christodoulou
+    given-names: Rafail C.
+    email: rafail99@stanford.edu
+preferred-citation:
+  type: article
+  title: "Diffusion–Perfusion Versus All-Sequence Radiomic Input for Distinguishing Tumor-Positive Disease from Treatment-Related Change: An Internal Held-Out Validation Study"
+  authors:
+    - family-names: Christodoulou
+      given-names: Rafail C.
+    - name: "and co-authors"
+  journal: Biomedicines
+  year: 2026
+  status: submitted
+references:
+  - type: dataset
+    title: "UCSD-PTGBM"
+    publisher:
+      name: The Cancer Imaging Archive
+    doi: 10.7937/fwv2-dt74

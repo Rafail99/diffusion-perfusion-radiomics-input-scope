@@ -1,0 +1,58 @@
+# Analysis settings. Paths are relative to the repository root; override any of them on the command line
+# (--feature-table, --clinical-table, --image-manifest, --output-dir, --figure-dir).
+
+paths:
+  feature_table: data/features.csv              # whole-lesion features, all exams (see data/README.md)
+  clinical_table: data/clinical.csv             # per-exam clinical variables (see data/README.md)
+  image_manifest: data/manifest.csv             # per-exam image and mask paths (figures, physiologic values)
+  physiologic_values: outputs/physiologic_values/physiologic_values_per_exam.csv
+  cbv_feature_table: outputs/cbv/features_cbv_replaces_dsc.csv
+  enhancing_feature_table: outputs/enhancing/features_enhancing.csv
+  output_dir: outputs
+  figure_dir: figures
+
+seed: 42                  # split, cross-validation, feature selection, Optuna, estimators, bootstrap
+n_jobs: null              # parallel workers; null = CPU count - 2
+
+split:
+  test_size: 0.30         # fraction of patients held out, stratified on the patient label
+  expected_counts:        # sanity check of the split composition; set to null to skip
+    dev: {exams: 167, patients: 124, TP_exams: 133, TRC_exams: 34, TP_patients: 104, TRC_patients: 20}
+    heldout: {exams: 76, patients: 54, TP_exams: 59, TRC_exams: 17, TP_patients: 46, TRC_patients: 8}
+
+features_per_sequence: 1223
+
+configurations:
+  ADC+DSC: [adc, dsc]
+  DWI+ADC+DSC: [dwi, adc, dsc]
+  All5: [t1ce, flair, dwi, adc, dsc]
+
+cv_folds: 5
+
+feature_selection:
+  q_grid: [0.05, 0.10, 0.25]      # Benjamini-Hochberg FDR threshold
+  cap_grid: [25, 50, 100]         # per-sequence intake cap
+  m_grid: [15, 30, 50]            # mRMR breadth
+  k_grid: [5, 10, 15, 20]         # final signature size
+  grid_metric: exam_oof_auc       # grid scored by exam-level out-of-fold AUC (L2 logistic regression, C = 1)
+  permutation_trees: 300
+  permutation_repeats: 20
+
+optuna_trials: 100
+
+bootstrap:
+  n: 2000                         # AUC, calibration, operating-point and decision-curve intervals
+  n_paired: 5000                  # paired AUC comparisons
+
+# Column names in the clinical table.
+clinical_columns:
+  case_id: ID
+  age: "Patient's Age"
+  sex: Sex at birth
+  mgmt: MGMT
+  idh: IDH
+  trc_subtype: negative_change_dx
+  bevacizumab_days: avastin_days_from_acquisition
+  days_from_initial_treatment: "Days from Acquisition to Date of initial surgery, treatment or diagnosis "
+  follow_up_days: Days from Acquisition to Date of last follow-up
+  last_radiation_days: Days from Acquistion to Date of last radiation prior to scan

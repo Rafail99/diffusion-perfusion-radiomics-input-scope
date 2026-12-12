@@ -1,0 +1,15 @@
+# Feature-extraction environment (Python 3.11), kept separate from the analysis environment.
+pyradiomics @ git+https://github.com/AIM-Harvard/pyradiomics@8ed579383b44806651c463d5e691f3b2b57522ab
+docopt==0.6.2
+importlib-resources==7.1.0
+nibabel==5.5.0
+numpy==2.4.6
+packaging==26.4
+pandas==3.1.2
+pykwalify==1.8.0
+python-dateutil==4.0.0
+pywavelets==1.9.0
+ruamel-yaml==0.19.1
+simpleitk==2.5.5
+typing-extensions==4.16.0
+tzdata==2026.6

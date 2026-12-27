@@ -149,7 +149,7 @@ def shap_panels(run_dir: Path, configurations: dict[str, list[str]], out_dir: Pa
         b.set_xlim(0, 115)
         b.set_xlabel("Sequence share (%)")
         b.spines[["top", "right"]].set_visible(False)
-    save(fig, out_dir, "Figure5_SHAP_three_configurations")
+    save(fig, out_dir, "Figure6_SHAP_three_configurations")
 
 
 def _canonical(path: str) -> np.ndarray:

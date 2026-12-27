@@ -3,6 +3,7 @@ message: "If you use this code, please cite the article below."
 title: "Diffusion–perfusion versus all-sequence radiomic input: analysis code"
 version: 1.0.0
 license: MIT
+repository-code: https://github.com/Rafail99/diffusion-perfusion-radiomics-input-scope
 authors:
   - family-names: Christodoulou
     given-names: Rafail C.
@@ -13,6 +14,8 @@ preferred-citation:
   authors:
     - family-names: Christodoulou
       given-names: Rafail C.
+    - family-names: Christofi
+      given-names: Giorgos
     - family-names: Vamvouras
       given-names: Georgios
     - family-names: Esmeraldo
@@ -28,11 +31,49 @@ preferred-citation:
     - family-names: Georgiou
       given-names: Michalis F.
   journal: Biomedicines
-  year: 2026
-  status: submitted
+  status: in-press
 references:
-  - type: dataset
-    title: "UCSD-PTGBM"
+  - type: data
+    title: "The University of California San Diego annotated post-treatment high-grade glioma multimodal MRI dataset (UCSD-PTGBM)"
+    version: "3"
+    year: 2025
+    authors:
+      - family-names: Gagnon
+        given-names: L.
+      - family-names: Gupta
+        given-names: D.
+      - family-names: Mastorakos
+        given-names: G.
+      - family-names: White
+        given-names: N.
+      - family-names: Goodwill
+        given-names: V.
+      - family-names: McDonald
+        given-names: C.
+      - family-names: Beaumont
+        given-names: T.
+      - family-names: Conlin
+        given-names: C.
+      - family-names: Seibert
+        given-names: T.
+      - family-names: Nguyen
+        given-names: U.
+      - family-names: Hattangadi-Gluth
+        given-names: J.
+      - family-names: Kesari
+        given-names: S.
+      - family-names: Schulte
+        given-names: J.
+      - family-names: Piccioni
+        given-names: D.
+      - family-names: Schmainda
+        given-names: K.
+      - family-names: Farid
+        given-names: N.
+      - family-names: Dale
+        given-names: A.
+      - family-names: Rudie
+        given-names: J.
     publisher:
       name: The Cancer Imaging Archive
     doi: 10.7937/fwv2-dt74

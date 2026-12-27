@@ -2,10 +2,10 @@
 
 Analysis code for the article *Diffusion–Perfusion Versus All-Sequence Radiomic Input for Distinguishing
 Tumor-Positive Disease from Treatment-Related Change: An Internal Held-Out Validation Study* (Biomedicines,
-under review).
+accepted).
 
 The study asks whether a narrow diffusion–perfusion input (ADC + DSC-derived CBF) distinguishes tumor-positive
-disease from treatment-related change after glioblastoma treatment as well as broader inputs (DWI + ADC + DSC, and
+disease from treatment-related change after treatment for high-grade glioma as well as broader inputs (DWI + ADC + DSC, and
 all five sequences: T1CE, FLAIR, DWI, ADC, DSC). Radiomic features are extracted from the whole post-treatment
 lesion. Patients are split once into a development set and a held-out set (70/30, stratified, seed 42). All
 modeling choices are made on the development set with patient-grouped 5-fold cross-validation: a
@@ -120,7 +120,7 @@ builders.
 | `13_seed_stability.py` | `outputs/seed_stability/` | all 20 seeds and their summary |
 | `14_locked_analyses.py` | `outputs/locked_analyses/` | held-out AUCs with CIs, paired bootstrap comparisons with Holm correction, calibration (slope, intercept, Brier and Brier skill, ICI, O:E, with CIs), operating points, decision curves, development-vs-held-out AUC, physiologic benchmark, clinical models, first exam, subgroup |
 | `15_tables.py` | `outputs/tables/` | Table 1 (development vs held-out), treatment-related-change subtypes, follow-up, misclassified patients, supplementary feature-selection, hyperparameter and search-space tables |
-| `16_figures.py` | `figures/` | Figure 2 (ROC, calibration, decision curves), Figures 3–4 (misclassified held-out patients), Figure 5 (SHAP) |
+| `16_figures.py` | `figures/` | Figure 2 (ROC, calibration, decision curves), Figures 4–5 (misclassified held-out patients), Figure 6 (SHAP); Figures 1 and 3 of the article are not produced by this script |
 
 ## Runtime and reproducibility
 
@@ -138,7 +138,7 @@ about 15 minutes; seed stability about 1.5 hours; feature extraction several hou
 If you use this code, please cite:
 
 > Christodoulou RC, et al. Diffusion–Perfusion Versus All-Sequence Radiomic Input for Distinguishing Tumor-Positive
-> Disease from Treatment-Related Change: An Internal Held-Out Validation Study. *Biomedicines* (under review).
+> Disease from Treatment-Related Change: An Internal Held-Out Validation Study. *Biomedicines* (accepted).
 
 and the dataset (Gagnon et al., *Scientific Data*, 2026; https://doi.org/10.7937/fwv2-dt74). See `CITATION.cff`.
 
